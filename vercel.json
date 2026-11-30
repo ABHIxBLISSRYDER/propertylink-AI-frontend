@@ -3,6 +3,10 @@
     {
       "source": "/api/:path*",
       "destination": "https://propertylink-ai-backend.onrender.com/api/:path*"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/index.html"
     }
   ]
 }
